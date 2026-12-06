@@ -29,7 +29,7 @@
 window_set_min_height(600);&#13;
 &#13;
 // Remember the Good Old Days of GameMaker 8.1 and before?&#13;
-// Remember the super customizable Mark Overmars PopUpBox?&#13;
+// Remember the super customizable Mark Overmars Pop Ups?&#13;
 // Well, they're back, and potentially better than ever...&#13;
 &#13;
 // Ubuntu requires GTK+3 and related packages to be installed:&#13;

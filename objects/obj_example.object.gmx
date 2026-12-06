@@ -32,11 +32,33 @@ window_set_min_height(600);&#13;
 // Remember the super customizable Mark Overmars PopUpBox?&#13;
 // Well, they're back, and potentially better than ever...&#13;
 &#13;
+// Ubuntu requires GTK+3 and related packages to be installed:&#13;
+// sudo apt install libgtk-3-dev libglib2.0-dev libgio-2.0-dev&#13;
+&#13;
+// All Parts of the Dialogs have Editable Text&#13;
+// Not only useful to change the wording of it&#13;
+// Also good for creating your own translation &#13;
+// American English is the Language by Default&#13;
+// There are Two Other Language Localizations:&#13;
+DialogSetLocaleToAmericanEnglish();&#13;
+//DialogSetLocaleToSimplifiedChinese();&#13;
+//DialogSetLocaleToBrazilianPortuguese();&#13;
+&#13;
 // Set Window Size for Dialogs:&#13;
 DialogSetWindowSize(720, 394);&#13;
 &#13;
+if (os_type == os_windows) {&#13;
+  // Embed All Dialogs in Main Game Window (Windows-Only):&#13;
+  environment_set_variable("IMGUI_DIALOG_EMBEDDED", string(true));&#13;
+} else if (os_type == os_linux) {&#13;
+  // Force Linux Adwaita Theme Blue Accent Color:&#13;
+  environment_unset_variable("XDG_CURRENT_DESKTOP");&#13;
+  // Uncomment the line below for Ubuntu Orange Core Accent Color:&#13;
+  // environment_set_variable("XDG_CURRENT_DESKTOP", "ubuntu:GNOME");&#13;
+}&#13;
+&#13;
 // Set Title Bar Caption of Non-File-or-Directory-Selection Dialogs:&#13;
-environment_set_variable("IMGUI_DIALOG_CAPTION", room_caption);&#13;
+environment_set_variable("IMGUI_DIALOG_CAPTION", window_get_caption());&#13;
 &#13;
 // Do Not Display Any Dialogs in Borderless Mode (Default Behavior):&#13;
 environment_set_variable("IMGUI_DIALOG_NOBORDER", string(false));&#13;
@@ -44,33 +66,11 @@ environment_set_variable("IMGUI_DIALOG_NOBORDER", string(false));&#13;
 // Do Not Display Any Dialog as a Fullscreen Window (Default Behavior):&#13;
 environment_set_variable("IMGUI_DIALOG_FULLSCREEN", string(false));&#13;
 &#13;
-// Select a Custom Theme for All Dialogs: &#13;
-// Classic=-1, Dark=0, Light=1, Custom=2&#13;
-// Example themes -1 to 1 are from ImGui&#13;
-environment_set_variable("IMGUI_DIALOG_THEME", string(2));&#13;
-&#13;
-// Set the Custom Color Theme:&#13;
-// Color Scheme (R,G,B=0,1,2) &#13;
-environment_set_variable("IMGUI_TEXT_COLOR_0", string(1));&#13;
-environment_set_variable("IMGUI_TEXT_COLOR_1", string(1));&#13;
-environment_set_variable("IMGUI_TEXT_COLOR_2", string(1));&#13;
-environment_set_variable("IMGUI_HEAD_COLOR_0", string(0.35));&#13;
-environment_set_variable("IMGUI_HEAD_COLOR_1", string(0.55));&#13;
-environment_set_variable("IMGUI_HEAD_COLOR_2", string(0.55));&#13;
-environment_set_variable("IMGUI_AREA_COLOR_0", string(0.18));&#13;
-environment_set_variable("IMGUI_AREA_COLOR_1", string(0.18));&#13;
-environment_set_variable("IMGUI_AREA_COLOR_2", string(0.18));&#13;
-environment_set_variable("IMGUI_BODY_COLOR_0", string(1));&#13;
-environment_set_variable("IMGUI_BODY_COLOR_1", string(1));&#13;
-environment_set_variable("IMGUI_BODY_COLOR_2", string(1));&#13;
-environment_set_variable("IMGUI_POPS_COLOR_0", string(0.07));&#13;
-environment_set_variable("IMGUI_POPS_COLOR_1", string(0.07));&#13;
-environment_set_variable("IMGUI_POPS_COLOR_2", string(0.07));&#13;
-&#13;
 // Desired Font Size:&#13;
 DialogSetFontSize(20);&#13;
 &#13;
-nDialogId = 0;</string>
+nDialogId = 0;&#13;
+</string>
           </argument>
         </arguments>
       </action>
@@ -146,7 +146,7 @@ if (nDialogId == 11) nDialogId = 0;</string>
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>if (alarm[0] > 0) exit;&#13;
+            <string>if (alarm[0] &gt; 0) exit;&#13;
 // Show OK-Only Message Box&#13;
 if (nDialogId == 0) { nDialogResult = show_message("This is a dialog box. Click OK to continue."); alarm[0] = 10; }&#13;
 &#13;

@@ -58,7 +58,7 @@ if (os_type == os_windows) {&#13;
 }&#13;
 &#13;
 // Set Title Bar Caption of Non-File-or-Directory-Selection Dialogs:&#13;
-environment_set_variable("IMGUI_DIALOG_CAPTION", window_get_caption());&#13;
+environment_set_variable("IMGUI_DIALOG_CAPTION", room_caption);&#13;
 &#13;
 // Do Not Display Any Dialogs in Borderless Mode (Default Behavior):&#13;
 environment_set_variable("IMGUI_DIALOG_NOBORDER", string(false));&#13;
@@ -69,8 +69,7 @@ environment_set_variable("IMGUI_DIALOG_FULLSCREEN", string(false));&#13;
 // Desired Font Size:&#13;
 DialogSetFontSize(20);&#13;
 &#13;
-nDialogId = 0;&#13;
-</string>
+nDialogId = 0;</string>
           </argument>
         </arguments>
       </action>

@@ -28,6 +28,10 @@
             <string>window_set_min_width(800);&#13;
 window_set_min_height(600);&#13;
 &#13;
+system_background_color = system_get_background_color();&#13;
+system_foreground_color = system_get_foreground_color();&#13;
+system_accent_color = system_get_accent_color();&#13;
+&#13;
 // Remember the Good Old Days of GameMaker 8.1 and before?&#13;
 // Remember the super-customizable Mark Overmars' Pop-Ups?&#13;
 // Well, they're back, and potentially better than ever...&#13;
@@ -199,7 +203,13 @@ if (nDialogId == 10) { nDialogResult = get_integer("Enter a number in the passwo
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>draw_set_color(c_white);&#13;
+            <string>draw_set_color(system_background_color);&#13;
+draw_rectangle(-32, -32, window_get_width() + 32, window_get_height() + 32, false);&#13;
+draw_set_color(system_accent_color);&#13;
+draw_rectangle(32, 32, window_get_width() - 32, window_get_height() - 32, false);&#13;
+draw_set_color(system_background_color);&#13;
+draw_rectangle(64, 64, window_get_width() - 64, window_get_height() - 64, false);&#13;
+draw_set_color(system_foreground_color);&#13;
 draw_set_halign(fa_center);&#13;
 draw_set_valign(fa_middle);&#13;
 draw_set_font(fnt_example);&#13;

@@ -37,7 +37,7 @@ system_accent_color = system_get_accent_color();&#13;
 // Well, they're back, and potentially better than ever...&#13;
 &#13;
 // Ubuntu requires GTK+3 and related packages to be installed:&#13;
-// sudo apt install libgtk-3-dev libglib2.0-dev libgio-2.0-dev&#13;
+// sudo apt install libgtk-3-dev libglib2.0-dev&#13;
 &#13;
 // Set Window Size for Dialogs:&#13;
 DialogSetWindowSize(720, 394);&#13;

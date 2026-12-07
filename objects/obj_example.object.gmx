@@ -42,13 +42,6 @@ system_accent_color = system_get_accent_color();&#13;
 // Set Window Size for Dialogs:&#13;
 DialogSetWindowSize(720, 394);&#13;
 &#13;
-if (os_type == os_linux) {&#13;
-  // Force Linux Adwaita Theme Blue Accent Color:&#13;
-  environment_unset_variable("XDG_CURRENT_DESKTOP");&#13;
-  // Uncomment the line below for Ubuntu Orange Core Accent Color:&#13;
-  // environment_set_variable("XDG_CURRENT_DESKTOP", "ubuntu:GNOME");&#13;
-}&#13;
-&#13;
 // Set Title Bar Caption of Non-File-or-Directory-Selection Dialogs:&#13;
 environment_set_variable("IMGUI_DIALOG_CAPTION", room_caption);&#13;
 &#13;
@@ -61,7 +54,7 @@ environment_set_variable("IMGUI_DIALOG_FULLSCREEN", string(false));&#13;
 // Desired Font Size:&#13;
 DialogSetFontSize(20);&#13;
 &#13;
-nDialogId = 0;</string>
+nDialogId = 0;&#13;</string>
           </argument>
         </arguments>
       </action>
@@ -115,7 +108,7 @@ if (nDialogId == 10) { show_message(nDialogResult); }&#13;
 nDialogId += 1;&#13;
 &#13;
 // End of Demo&#13;
-if (nDialogId == 11) nDialogId = 0;</string>
+if (nDialogId == 11) nDialogId = 0;&#13;</string>
           </argument>
         </arguments>
       </action>
@@ -181,7 +174,7 @@ if (nDialogId == 9) environment_set_variable("IMGUI_DIALOG_PASSWORD", string(tru
 if (nDialogId == 9) { lpDialogResult = get_string("Enter a string in the password box below:", "ENTER TEXT HERE"); alarm[0] = 10; }&#13;
 &#13;
 // Enter a Number in the TextBox and Echo the Result&#13;
-if (nDialogId == 10) { nDialogResult = get_integer("Enter a number in the password box below:", 404); alarm[0] = 10; }</string>
+if (nDialogId == 10) { nDialogResult = get_integer("Enter a number in the password box below:", 404); alarm[0] = 10; }&#13;</string>
           </argument>
         </arguments>
       </action>
@@ -213,7 +206,7 @@ draw_set_color(system_foreground_color);&#13;
 draw_set_halign(fa_center);&#13;
 draw_set_valign(fa_middle);&#13;
 draw_set_font(fnt_example);&#13;
-draw_text(400, 300, "Left-Click to Open a Dialog Box!")</string>
+draw_text(400, 300, "Left-Click to Open a Dialog Box!");&#13;</string>
           </argument>
         </arguments>
       </action>

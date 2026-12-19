@@ -1,4 +1,8 @@
 # SDL2 ImGui File Dialogs STIGMA
 Create Dear ImGui Dialog Boxes, (Both File Selection and Beyond), in [STIGMA](https://github.com/samuelvenable/stigma-dev)
 
-![Slideshow](slideshow.gif)
+![Windows](win32.gif)
+
+![macOS](macos.gif)
+
+![Linux](linux.gif)

@@ -3,6 +3,6 @@ Create Dear ImGui Dialog Boxes, (Both File Selection and Beyond), in [STIGMA](ht
 
 ![Windows](win32.gif)
 
-![Linux](linux.gif)
-
 ![macOS](macos.gif)
+
+![Linux](linux.gif)

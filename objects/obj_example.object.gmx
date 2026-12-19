@@ -25,7 +25,8 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>window_set_min_width(800);&#13;
+            <string>window_set_icon(spr_example, 0);&#13;
+window_set_min_width(800);&#13;
 window_set_min_height(600);&#13;
 &#13;
 system_background_color = system_get_background_color();&#13;
@@ -54,7 +55,7 @@ environment_set_variable("IMGUI_DIALOG_FULLSCREEN", string(false));&#13;
 // Desired Font Size:&#13;
 DialogSetFontSize(20);&#13;
 &#13;
-nDialogId = 0;&#13;</string>
+nDialogId = 0;</string>
           </argument>
         </arguments>
       </action>

@@ -208,7 +208,7 @@ draw_set_color(system_foreground_color);&#13;
 draw_set_halign(fa_center);&#13;
 draw_set_valign(fa_middle);&#13;
 draw_set_font(fnt_example);&#13;
-draw_text(400, 300, "Left-Click to#Open a Dialog Box!");</string>
+draw_text(320, 240, "Left-Click to#Open a Dialog Box!");</string>
           </argument>
         </arguments>
       </action>

@@ -26,8 +26,8 @@
           <argument>
             <kind>1</kind>
             <string>window_set_icon(spr_example, 0);&#13;
-window_set_min_width(800);&#13;
-window_set_min_height(600);&#13;
+window_set_min_width(640);&#13;
+window_set_min_height(480);&#13;
 &#13;
 system_background_color = system_get_background_color();&#13;
 system_foreground_color = system_get_foreground_color();&#13;
@@ -132,6 +132,7 @@ if (nDialogId == 11) nDialogId = 0;&#13;</string>
           <argument>
             <kind>1</kind>
             <string>if (alarm[0] &gt; 0) exit;&#13;
+&#13;
 // Show OK-Only Message Box&#13;
 if (nDialogId == 0) { nDialogResult = show_message("This is a dialog box. Click OK to continue."); alarm[0] = 10; }&#13;
 &#13;
@@ -175,7 +176,7 @@ if (nDialogId == 9) environment_set_variable("IMGUI_DIALOG_PASSWORD", string(tru
 if (nDialogId == 9) { lpDialogResult = get_string("Enter a string in the password box below:", "ENTER TEXT HERE"); alarm[0] = 10; }&#13;
 &#13;
 // Enter a Number in the TextBox and Echo the Result&#13;
-if (nDialogId == 10) { nDialogResult = get_integer("Enter a number in the password box below:", 404); alarm[0] = 10; }&#13;</string>
+if (nDialogId == 10) { nDialogResult = get_integer("Enter a number in the password box below:", 404); alarm[0] = 10; }</string>
           </argument>
         </arguments>
       </action>
@@ -207,7 +208,7 @@ draw_set_color(system_foreground_color);&#13;
 draw_set_halign(fa_center);&#13;
 draw_set_valign(fa_middle);&#13;
 draw_set_font(fnt_example);&#13;
-draw_text(400, 300, "Left-Click to Open a Dialog Box!");&#13;</string>
+draw_text(400, 300, "Left-Click to#Open a Dialog Box!");</string>
           </argument>
         </arguments>
       </action>
